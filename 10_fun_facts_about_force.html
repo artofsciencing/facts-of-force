@@ -1,0 +1,95 @@
+
+<style>
+  .facts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px 0; }
+  .fact-card { border-radius: var(--border-radius-lg); padding: 16px; border: 0.5px solid var(--color-border-tertiary); background: var(--color-background-secondary); cursor: pointer; transition: border-color .2s; }
+  .fact-card:hover { border-color: var(--color-border-primary); }
+  .fact-num { font-size: 11px; font-weight: 500; color: var(--color-text-tertiary); margin-bottom: 4px; letter-spacing: .04em; }
+  .fact-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 6px; line-height: 1.4; }
+  .fact-body { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 500; border-radius: 100px; padding: 2px 8px; margin-bottom: 8px; }
+  .t-blue { background: #E6F1FB; color: #0C447C; }
+  .t-amber { background: #FAEEDA; color: #633806; }
+  .t-teal { background: #E1F5EE; color: #085041; }
+  .t-coral { background: #FAECE7; color: #4A1B0C; }
+  .t-purple { background: #EEEDFE; color: #26215C; }
+  @media (prefers-color-scheme: dark) {
+    .t-blue { background: #0C447C; color: #B5D4F4; }
+    .t-amber { background: #633806; color: #FAC775; }
+    .t-teal { background: #085041; color: #9FE1CB; }
+    .t-coral { background: #4A1B0C; color: #F5C4B3; }
+    .t-purple { background: #26215C; color: #CECBF6; }
+  }
+</style>
+<div class="facts-grid">
+
+  <div class="fact-card">
+    <div class="fact-num">01</div>
+    <span class="tag t-blue">Newton's 2nd Law</span>
+    <div class="fact-title">Force = mass × acceleration</div>
+    <div class="fact-body">This single equation, F = ma, underpins most of classical mechanics. Double the mass, double the force needed to accelerate it by the same amount.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">02</div>
+    <span class="tag t-coral">Fundamental forces</span>
+    <div class="fact-title">There are only 4 fundamental forces</div>
+    <div class="fact-body">Gravity, electromagnetism, the weak nuclear force, and the strong nuclear force. Everything you've ever pushed or pulled is ultimately one of these four.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">03</div>
+    <span class="tag t-teal">Gravity</span>
+    <div class="fact-title">Gravity is the weakest force — by far</div>
+    <div class="fact-body">The strong nuclear force is about 10³⁸ times stronger than gravity. A tiny magnet can lift a paperclip, overcoming the gravitational pull of the entire Earth.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">04</div>
+    <span class="tag t-purple">Measurement</span>
+    <div class="fact-title">Force is measured in Newtons</div>
+    <div class="fact-body">One Newton is the force needed to accelerate 1 kg by 1 m/s². Biting into an apple takes roughly 35 N — and Isaac Newton was famously inspired by one falling.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">05</div>
+    <span class="tag t-blue">Contact forces</span>
+    <div class="fact-title">Normal force isn't just "pushing up"</div>
+    <div class="fact-body">The normal force always acts perpendicular to a surface, not just vertically. On a slope it tilts with the surface, which is why objects slide differently at different angles.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">06</div>
+    <span class="tag t-amber">Newton's 3rd Law</span>
+    <div class="fact-title">Every force has an equal and opposite force</div>
+    <div class="fact-body">When you push a wall, the wall pushes back with exactly the same force. Rockets work entirely on this principle — pushing exhaust gas backward thrusts the rocket forward.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">07</div>
+    <span class="tag t-teal">Strong nuclear</span>
+    <div class="fact-title">The strong force only works at tiny distances</div>
+    <div class="fact-body">It's incredibly powerful but vanishes beyond about 1 femtometre (10⁻¹⁵ m). This is why atomic nuclei are so small — the force holding them together has an extremely short range.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">08</div>
+    <span class="tag t-coral">Electromagnetism</span>
+    <div class="fact-title">Friction is electromagnetic</div>
+    <div class="fact-body">Friction between surfaces is actually electrons in atoms repelling each other. There's no real "contact" — atoms never physically touch; they just get close enough to repel strongly.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">09</div>
+    <span class="tag t-purple">General Relativity</span>
+    <div class="fact-title">Einstein said gravity isn't really a force</div>
+    <div class="fact-body">In general relativity, gravity is the curvature of spacetime caused by mass. Objects follow curved paths not because a force pulls them, but because spacetime itself is bent.</div>
+  </div>
+
+  <div class="fact-card">
+    <div class="fact-num">10</div>
+    <span class="tag t-amber">Everyday life</span>
+    <div class="fact-title">You exert force just by existing</div>
+    <div class="fact-body">Your body exerts gravitational force on every other object in the universe — including distant stars. It's vanishingly small, but under Newton's law of universal gravitation, the range is infinite.</div>
+  </div>
+
+</div>
